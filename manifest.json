@@ -1,0 +1,9 @@
+{
+  "id": "community.halbat.alsharaf",
+  "version": "1.0.0",
+  "name": "حلبة الشرف",
+  "description": "كتالوج عروض ROH مرتب بالعربي",
+  "resources": ["catalog", {"name": "meta", "types": ["movie"], "idPrefixes": ["hsh_"]}],
+  "types": ["movie"],
+  "catalogs": [{"type": "movie", "id": "roh2002", "name": "ROH 2002"}]
+}
