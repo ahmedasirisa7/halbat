@@ -1,9 +1,148 @@
 {
-  "id": "community.halbat.alsharaf",
-  "version": "1.0.0",
-  "name": "حلبة الشرف",
-  "description": "كتالوج عروض ROH مرتب بالعربي",
-  "resources": ["catalog", {"name": "meta", "types": ["movie"], "idPrefixes": ["hsh_"]}],
-  "types": ["movie"],
-  "catalogs": [{"type": "movie", "id": "roh2002", "name": "ROH 2002"}]
+ "id": "community.halbat.alsharaf",
+ "version": "1.1.0",
+ "name": "حلبة الشرف",
+ "description": "كتالوج عروض ROH مرتب بالعربي",
+ "resources": [
+  "catalog",
+  {
+   "name": "meta",
+   "types": [
+    "movie"
+   ],
+   "idPrefixes": [
+    "hsh_"
+   ]
+  }
+ ],
+ "types": [
+  "movie"
+ ],
+ "catalogs": [
+  {
+   "type": "movie",
+   "id": "roh2002",
+   "name": "ROH 2002"
+  },
+  {
+   "type": "movie",
+   "id": "roh2003",
+   "name": "ROH 2003"
+  },
+  {
+   "type": "movie",
+   "id": "roh2004",
+   "name": "ROH 2004"
+  },
+  {
+   "type": "movie",
+   "id": "roh2005",
+   "name": "ROH 2005"
+  },
+  {
+   "type": "movie",
+   "id": "roh2006",
+   "name": "ROH 2006"
+  },
+  {
+   "type": "movie",
+   "id": "roh2007",
+   "name": "ROH 2007"
+  },
+  {
+   "type": "movie",
+   "id": "roh2008",
+   "name": "ROH 2008"
+  },
+  {
+   "type": "movie",
+   "id": "roh2009",
+   "name": "ROH 2009"
+  },
+  {
+   "type": "movie",
+   "id": "roh2010",
+   "name": "ROH 2010"
+  },
+  {
+   "type": "movie",
+   "id": "roh2011",
+   "name": "ROH 2011"
+  },
+  {
+   "type": "movie",
+   "id": "roh2012",
+   "name": "ROH 2012"
+  },
+  {
+   "type": "movie",
+   "id": "roh2013",
+   "name": "ROH 2013"
+  },
+  {
+   "type": "movie",
+   "id": "roh2014",
+   "name": "ROH 2014"
+  },
+  {
+   "type": "movie",
+   "id": "roh2015",
+   "name": "ROH 2015"
+  },
+  {
+   "type": "movie",
+   "id": "roh2016",
+   "name": "ROH 2016"
+  },
+  {
+   "type": "movie",
+   "id": "roh2017",
+   "name": "ROH 2017"
+  },
+  {
+   "type": "movie",
+   "id": "roh2018",
+   "name": "ROH 2018"
+  },
+  {
+   "type": "movie",
+   "id": "roh2019",
+   "name": "ROH 2019"
+  },
+  {
+   "type": "movie",
+   "id": "roh2020",
+   "name": "ROH 2020"
+  },
+  {
+   "type": "movie",
+   "id": "roh2021",
+   "name": "ROH 2021"
+  },
+  {
+   "type": "movie",
+   "id": "roh2022",
+   "name": "ROH 2022"
+  },
+  {
+   "type": "movie",
+   "id": "roh2023",
+   "name": "ROH 2023"
+  },
+  {
+   "type": "movie",
+   "id": "roh2024",
+   "name": "ROH 2024"
+  },
+  {
+   "type": "movie",
+   "id": "roh2025",
+   "name": "ROH 2025"
+  },
+  {
+   "type": "movie",
+   "id": "roh2026",
+   "name": "ROH 2026"
+  }
+ ]
 }
